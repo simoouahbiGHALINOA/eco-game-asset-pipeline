@@ -1,0 +1,8 @@
+{
+  "algorithm": "aes-256-gcm",
+  "repository": "eco-game-asset-pipeline",
+  "iv": "LZW6t4GvD9P_s0hS",
+  "authTag": "1ayv-NSrtJ8ag7iig_Gr5g",
+  "ciphertext": "yh3GBLz2n9U26ZOCjMNbk893CV4crW-WlT-9I1eSYgxxphqhEBSygavyPvTyV0kwXpS8nX_DlKOSTaMu86EqhkDJ0kNRkPtucY3XrJU1Elv62wF1c1IiwQZMSub-WDapUIwuUD9p_htBw6kHAulwXSmwkC5PtNGldC0_HFLnyg1dE8Fd_q_oAi8hln6czzRsHC5vetMJ6jr4n1mKCvsL5WCwYgU-1H2I2qytPulos60Si8vOEC6jBbwC3inuN6xVlOra6YFMJEnuot-nECcE2mbHcqNW4aZsQoFxrFr_om_K8XxLfXT2wvQ1gxdivLRVFJebu4u4sDFkMNtWgzqQN05DKbBouVzvfoO3nfAyb2btrxLBWthrsL204Jcpn-CRRADVrxfLbi7Q1vZ1N51VyFsSl13pioo8fMgfYpXo0-owDUQb3hfwdGGOHj3W-IYZkq0VR23rhBE0CaRA98WadUuMuZlYgXGlklQGTpZye3hoazrxzGrQBoz8_ggvuqy1DHzVRXEzgOS003jb3HaP2Gw8Q1nscILLvC3VTUVn9M9F1BD8FxRg5V3Drj3xOyDo-BsOsuNVXirZmMQRtW21Dl9XimQw0_I8wqpAkchp32aRsF-OVZA2xQTUFQ7umqj0qGmoo8hdH-2NeKMzomHF-Xel-o8P5SkxM_W2kZ6H28gCVduFEZcAagcy2hqiTJvBdqFrX1cXJfTfi66FMg2hQYyxM0iJ46-G_yrZWciDT8qR8TvPchpBjCQAdg",
+  "encryptedAt": "2026-12-11T07:27:53.657Z"
+}
