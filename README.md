@@ -80,3 +80,15 @@ for related projects and shared tooling.
 [Repository](https://github.com/simoouahbiGHALINOA/eco-game-asset-pipeline) | [README](https://github.com/simoouahbiGHALINOA/eco-game-asset-pipeline#readme) | [License](https://github.com/simoouahbiGHALINOA/eco-game-asset-pipeline/blob/main/LICENSE.md)
 
 </div>
+
+<!-- ECO-SYS PROFILE START -->
+## 🌿 Game Asset Pipeline
+
+**About 🧭:** Python manifest validation for game 🧩 asset build pipelines | ECO-SYS
+
+💡 **Website:** [https://simoouahbighalinoa.github.io/eco-game-asset-pipeline/](https://simoouahbighalinoa.github.io/eco-game-asset-pipeline/)
+
+**Contribute 🧰:** Developers, researchers, educators, and community members are invited to explore, share feedback, improve documentation, and propose practical changes through issues and pull requests. 🥨
+
+🐬 **Guiding values:** Open collaboration | clear documentation | reliable, useful software.
+<!-- ECO-SYS PROFILE END -->
