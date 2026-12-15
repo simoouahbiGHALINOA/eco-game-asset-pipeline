@@ -27,17 +27,13 @@ host's secret environment, never in the frontend or repository.
 
 The site stores the theme preference in the `eco-theme` cookie and browser
 storage. The authentication API uses host-only, HttpOnly cookies for OAuth
-state and protected-user sessions. The music player stores visitor-added files
-in IndexedDB and saved audio URLs and playback position in the visitor's
-browser. The site does not upload those files, encrypt them, or synchronize
-them between devices. A saved audio URL is contacted only when the visitor
-chooses to play it. See the [cookie and browser storage policy](./COOKIE_POLICY.md).
+state and protected-user sessions. See the
+[cookie and browser storage policy](./COOKIE_POLICY.md).
 
 Never publish cookie values, passwords, access tokens, private signed URLs, or
-sensitive personal information in screenshots, issues, playlists, browser
-storage, or public content. If an authentication cookie is exposed, sign out
-and revoke the affected session. Only publish audio you own or are authorized
-to use.
+sensitive personal information in screenshots, issues, browser storage, or
+public content. If an authentication cookie is exposed, sign out and revoke the
+affected session.
 
 ## Vulnerability reporting
 
