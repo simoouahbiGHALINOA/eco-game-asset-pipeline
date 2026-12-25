@@ -1,5 +1,5 @@
 {
-  "name": "eco-game-asset-pipeline",
+  "name": "@eco/game-asset-pipeline",
   "private": true,
   "version": "1.0.0",
   "license": "MIT",
